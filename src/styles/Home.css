@@ -1,0 +1,154 @@
+.individual-answer-container, .individual-answer-container-true, .individual-answer-container-false {
+
+    width: 40%;
+    margin-bottom: 10px;
+    border: 1px solid #f0f2f5;
+
+    cursor: pointer;
+
+    width: 600px;
+    border-radius: 14px;
+
+    color: #333333;
+}
+
+.individual-answer-container p, .individual-answer-container-true p, .individual-answer-container-false p {
+    margin-left: 20px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.individual-answer-container:hover {
+    backdrop-filter: blur(5px); /* Adds blur */
+    -webkit-backdrop-filter: blur(5px); /* Safari support */
+    background-color: rgba(255, 255, 255, 0.2); /* Slightly more visible on hover */
+}
+.individual-answer-container-false {
+    background-color: rgba(255, 0, 0, 0.1); /* reddish tint */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px); /* for Safari */
+}
+.individual-answer-container-true {
+
+    background-color: rgba(0, 255, 0, 0.1);
+    backdrop-filter: blur(5px); /* Adds blur */
+    -webkit-backdrop-filter: blur(5px); /* Safari support */
+
+}
+
+
+body {
+    font-family: 'Lato';
+    display: flex;
+    align-items: center; /* Vertically centers the content */
+    justify-content: center; /* Horizontally centers the content (optional) */
+    min-height: 100vh; /* Ensures the body takes up at least the full viewport height */
+    margin: 0; /* Removes default body margin */
+    width: 100%;
+}
+
+
+.main-outer-wrapper {
+  position: relative;
+  z-index: 1;
+  background-color: transparent; /* semi-transparent */
+  border: 1px solid #f0f2f5;
+  padding: 2rem;
+  border-radius: 10px;
+  min-width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+   backdrop-filter: blur(20px); /* Adds blur */
+}
+
+.spline-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+
+}
+
+.user-info-container {
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.user-info-score-container {
+    border-radius: 100px;
+
+}
+
+.question-container p {
+    color: #333333;
+    font-size: 20px;
+}
+
+.next-question-button-container {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+
+
+
+
+/* From Uiverse.io by alexmaracinaru */ 
+.cta {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.cta span {
+  padding-bottom: 7px;
+  letter-spacing: 4px;
+  font-size: 14px;
+  padding-right: 15px;
+  text-transform: uppercase;
+}
+
+.cta svg {
+  transform: translateX(-8px);
+  transition: all 0.3s ease;
+}
+
+.cta:hover svg {
+  transform: translateX(0);
+}
+
+.cta:active svg {
+  transform: scale(0.9);
+}
+
+.hover-underline-animation {
+  position: relative;
+  color: #333333;
+  padding-bottom: 20px;
+}
+
+.hover-underline-animation:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #333333;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.cta:hover .hover-underline-animation:after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
